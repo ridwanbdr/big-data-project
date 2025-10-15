@@ -1,0 +1,13 @@
+exit
+db.twitter_posts.find().limit(2)
+db.kompas_articles.find().limit(2)
+show collections
+use social_data
+show dbs
+db.twitter_posts.find().limit(5)
+db.kompas_articles.find().limit(5)
+db.twitter_posts.countDocuments()
+show collections
+show dbs
+use social_data
+show dbs

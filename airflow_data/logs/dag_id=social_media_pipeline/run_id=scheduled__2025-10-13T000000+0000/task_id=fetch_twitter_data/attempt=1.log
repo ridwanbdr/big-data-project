@@ -1,0 +1,21 @@
+[2025-10-14T10:41:43.072+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: social_media_pipeline.fetch_twitter_data scheduled__2025-10-13T00:00:00+00:00 [queued]>
+[2025-10-14T10:41:43.083+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: social_media_pipeline.fetch_twitter_data scheduled__2025-10-13T00:00:00+00:00 [queued]>
+[2025-10-14T10:41:43.084+0000] {taskinstance.py:2170} INFO - Starting attempt 1 of 2
+[2025-10-14T10:41:43.114+0000] {taskinstance.py:2191} INFO - Executing <Task(PythonOperator): fetch_twitter_data> on 2025-10-13 00:00:00+00:00
+[2025-10-14T10:41:43.117+0000] {standard_task_runner.py:60} INFO - Started process 87 to run task
+[2025-10-14T10:41:43.121+0000] {standard_task_runner.py:87} INFO - Running: ['airflow', 'tasks', 'run', 'social_media_pipeline', 'fetch_twitter_data', 'scheduled__2025-10-13T00:00:00+00:00', '--job-id', '9', '--raw', '--subdir', 'DAGS_FOLDER/data_pipeline.py', '--cfg-path', '/tmp/tmp_vtmfbin']
+[2025-10-14T10:41:43.123+0000] {standard_task_runner.py:88} INFO - Job 9: Subtask fetch_twitter_data
+[2025-10-14T10:41:43.158+0000] {logging_mixin.py:188} WARNING - /home/airflow/.local/lib/python3.8/site-packages/airflow/settings.py:194 DeprecationWarning: The sql_alchemy_conn option in [core] has been moved to the sql_alchemy_conn option in [database] - the old setting has been used, but please update your config.
+[2025-10-14T10:41:43.206+0000] {task_command.py:423} INFO - Running <TaskInstance: social_media_pipeline.fetch_twitter_data scheduled__2025-10-13T00:00:00+00:00 [running]> on host a88d63223070
+[2025-10-14T10:41:43.323+0000] {taskinstance.py:2480} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='ridwan' AIRFLOW_CTX_DAG_ID='social_media_pipeline' AIRFLOW_CTX_TASK_ID='fetch_twitter_data' AIRFLOW_CTX_EXECUTION_DATE='2025-10-13T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2025-10-13T00:00:00+00:00'
+[2025-10-14T10:41:43.324+0000] {logging_mixin.py:188} INFO - ==================================================
+[2025-10-14T10:41:43.325+0000] {logging_mixin.py:188} INFO - [TASK] Starting fetch_twitter_task
+[2025-10-14T10:41:43.325+0000] {logging_mixin.py:188} INFO - ==================================================
+[2025-10-14T10:41:43.325+0000] {logging_mixin.py:188} INFO - [TWITTER] Fetching tweets with query: 'AI', count: 15
+[2025-10-14T10:41:46.720+0000] {logging_mixin.py:188} INFO - [TWITTER] ✅ Berhasil fetch 12 tweets
+[2025-10-14T10:41:46.743+0000] {logging_mixin.py:188} INFO - [MONGODB] ✅ 12 records inserted into 'twitter_posts'
+[2025-10-14T10:41:46.745+0000] {logging_mixin.py:188} INFO - [TASK] ✅ Twitter task completed: 12 tweets
+[2025-10-14T10:41:46.745+0000] {python.py:201} INFO - Done. Returned value was: None
+[2025-10-14T10:41:46.756+0000] {taskinstance.py:1138} INFO - Marking task as SUCCESS. dag_id=social_media_pipeline, task_id=fetch_twitter_data, execution_date=20251013T000000, start_date=20251014T104143, end_date=20251014T104146
+[2025-10-14T10:41:46.825+0000] {local_task_job_runner.py:234} INFO - Task exited with return code 0
+[2025-10-14T10:41:46.851+0000] {taskinstance.py:3280} INFO - 1 downstream tasks scheduled from follow-on schedule check

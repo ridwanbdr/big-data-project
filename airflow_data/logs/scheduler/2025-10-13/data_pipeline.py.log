@@ -1,0 +1,606 @@
+[2025-10-13T06:45:37.010+0000] {processor.py:161} INFO - Started process (PID=61) to work on /opt/airflow/dags/data_pipeline.py
+[2025-10-13T06:45:37.012+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_pipeline.py for tasks to queue
+[2025-10-13T06:45:37.013+0000] {logging_mixin.py:188} INFO - [2025-10-13T06:45:37.013+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T06:45:37.324+0000] {logging_mixin.py:188} INFO - [2025-10-13T06:45:37.321+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/data_pipeline.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/data_pipeline.py", line 6, in <module>
+    from crawl_kompas import crawl_kompas
+ModuleNotFoundError: No module named 'crawl_kompas'
+[2025-10-13T06:45:37.326+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T06:45:37.361+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_pipeline.py took 0.355 seconds
+[2025-10-13T06:46:08.470+0000] {processor.py:161} INFO - Started process (PID=79) to work on /opt/airflow/dags/data_pipeline.py
+[2025-10-13T06:46:08.472+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_pipeline.py for tasks to queue
+[2025-10-13T06:46:08.474+0000] {logging_mixin.py:188} INFO - [2025-10-13T06:46:08.473+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T06:46:08.581+0000] {logging_mixin.py:188} INFO - [2025-10-13T06:46:08.579+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/data_pipeline.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/data_pipeline.py", line 6, in <module>
+    from crawl_kompas import crawl_kompas
+ModuleNotFoundError: No module named 'crawl_kompas'
+[2025-10-13T06:46:08.582+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T06:46:08.616+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_pipeline.py took 0.150 seconds
+[2025-10-13T06:46:39.148+0000] {processor.py:161} INFO - Started process (PID=80) to work on /opt/airflow/dags/data_pipeline.py
+[2025-10-13T06:46:39.149+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_pipeline.py for tasks to queue
+[2025-10-13T06:46:39.150+0000] {logging_mixin.py:188} INFO - [2025-10-13T06:46:39.150+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T06:46:39.256+0000] {logging_mixin.py:188} INFO - [2025-10-13T06:46:39.253+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/data_pipeline.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/data_pipeline.py", line 6, in <module>
+    from crawl_kompas import crawl_kompas
+ModuleNotFoundError: No module named 'crawl_kompas'
+[2025-10-13T06:46:39.257+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T06:46:39.292+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_pipeline.py took 0.146 seconds
+[2025-10-13T06:47:09.698+0000] {processor.py:161} INFO - Started process (PID=82) to work on /opt/airflow/dags/data_pipeline.py
+[2025-10-13T06:47:09.699+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_pipeline.py for tasks to queue
+[2025-10-13T06:47:09.700+0000] {logging_mixin.py:188} INFO - [2025-10-13T06:47:09.700+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T06:47:09.827+0000] {logging_mixin.py:188} INFO - [2025-10-13T06:47:09.822+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/data_pipeline.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/data_pipeline.py", line 6, in <module>
+    from crawl_kompas import crawl_kompas
+ModuleNotFoundError: No module named 'crawl_kompas'
+[2025-10-13T06:47:09.828+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T06:47:09.867+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_pipeline.py took 0.173 seconds
+[2025-10-13T06:47:40.263+0000] {processor.py:161} INFO - Started process (PID=83) to work on /opt/airflow/dags/data_pipeline.py
+[2025-10-13T06:47:40.264+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_pipeline.py for tasks to queue
+[2025-10-13T06:47:40.265+0000] {logging_mixin.py:188} INFO - [2025-10-13T06:47:40.264+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T06:47:40.377+0000] {logging_mixin.py:188} INFO - [2025-10-13T06:47:40.374+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/data_pipeline.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/data_pipeline.py", line 6, in <module>
+    from crawl_kompas import crawl_kompas
+ModuleNotFoundError: No module named 'crawl_kompas'
+[2025-10-13T06:47:40.378+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T06:47:40.409+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_pipeline.py took 0.150 seconds
+[2025-10-13T06:48:10.862+0000] {processor.py:161} INFO - Started process (PID=84) to work on /opt/airflow/dags/data_pipeline.py
+[2025-10-13T06:48:10.863+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_pipeline.py for tasks to queue
+[2025-10-13T06:48:10.864+0000] {logging_mixin.py:188} INFO - [2025-10-13T06:48:10.864+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T06:48:10.978+0000] {logging_mixin.py:188} INFO - [2025-10-13T06:48:10.975+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/data_pipeline.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/data_pipeline.py", line 6, in <module>
+    from crawl_kompas import crawl_kompas
+ModuleNotFoundError: No module named 'crawl_kompas'
+[2025-10-13T06:48:10.979+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T06:48:11.014+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_pipeline.py took 0.154 seconds
+[2025-10-13T06:48:41.476+0000] {processor.py:161} INFO - Started process (PID=85) to work on /opt/airflow/dags/data_pipeline.py
+[2025-10-13T06:48:41.477+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_pipeline.py for tasks to queue
+[2025-10-13T06:48:41.478+0000] {logging_mixin.py:188} INFO - [2025-10-13T06:48:41.478+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T06:48:41.725+0000] {processor.py:840} INFO - DAG(s) 'social_media_pipeline' retrieved from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T06:48:41.886+0000] {logging_mixin.py:188} INFO - [2025-10-13T06:48:41.884+0000] {override.py:1769} INFO - Created Permission View: can read on DAG:social_media_pipeline
+[2025-10-13T06:48:41.924+0000] {logging_mixin.py:188} INFO - [2025-10-13T06:48:41.923+0000] {override.py:1769} INFO - Created Permission View: can edit on DAG:social_media_pipeline
+[2025-10-13T06:48:41.960+0000] {logging_mixin.py:188} INFO - [2025-10-13T06:48:41.959+0000] {override.py:1769} INFO - Created Permission View: can delete on DAG:social_media_pipeline
+[2025-10-13T06:48:41.960+0000] {logging_mixin.py:188} INFO - [2025-10-13T06:48:41.960+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-10-13T06:48:41.980+0000] {logging_mixin.py:188} INFO - [2025-10-13T06:48:41.979+0000] {dag.py:3058} INFO - Creating ORM DAG for social_media_pipeline
+[2025-10-13T06:48:41.997+0000] {logging_mixin.py:188} INFO - [2025-10-13T06:48:41.997+0000] {dag.py:3823} INFO - Setting next_dagrun for social_media_pipeline to 2025-10-12 00:00:00+00:00, run_after=2025-10-13 00:00:00+00:00
+[2025-10-13T06:48:42.095+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_pipeline.py took 0.621 seconds
+[2025-10-13T06:49:13.125+0000] {processor.py:161} INFO - Started process (PID=86) to work on /opt/airflow/dags/data_pipeline.py
+[2025-10-13T06:49:13.126+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_pipeline.py for tasks to queue
+[2025-10-13T06:49:13.127+0000] {logging_mixin.py:188} INFO - [2025-10-13T06:49:13.127+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T06:49:13.324+0000] {processor.py:840} INFO - DAG(s) 'social_media_pipeline' retrieved from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T06:49:13.357+0000] {logging_mixin.py:188} INFO - [2025-10-13T06:49:13.357+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-10-13T06:49:13.384+0000] {logging_mixin.py:188} INFO - [2025-10-13T06:49:13.384+0000] {dag.py:3823} INFO - Setting next_dagrun for social_media_pipeline to 2025-10-12 00:00:00+00:00, run_after=2025-10-13 00:00:00+00:00
+[2025-10-13T06:49:13.435+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_pipeline.py took 0.313 seconds
+[2025-10-13T06:49:58.299+0000] {processor.py:161} INFO - Started process (PID=61) to work on /opt/airflow/dags/data_pipeline.py
+[2025-10-13T06:49:58.301+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_pipeline.py for tasks to queue
+[2025-10-13T06:49:58.302+0000] {logging_mixin.py:188} INFO - [2025-10-13T06:49:58.302+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T06:49:58.536+0000] {processor.py:840} INFO - DAG(s) 'social_media_pipeline' retrieved from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T06:49:58.552+0000] {logging_mixin.py:188} INFO - [2025-10-13T06:49:58.552+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-10-13T06:49:58.582+0000] {logging_mixin.py:188} INFO - [2025-10-13T06:49:58.582+0000] {dag.py:3823} INFO - Setting next_dagrun for social_media_pipeline to 2025-10-12 00:00:00+00:00, run_after=2025-10-13 00:00:00+00:00
+[2025-10-13T06:49:58.651+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_pipeline.py took 0.356 seconds
+[2025-10-13T06:50:29.726+0000] {processor.py:161} INFO - Started process (PID=79) to work on /opt/airflow/dags/data_pipeline.py
+[2025-10-13T06:50:29.727+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_pipeline.py for tasks to queue
+[2025-10-13T06:50:29.728+0000] {logging_mixin.py:188} INFO - [2025-10-13T06:50:29.728+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T06:50:29.924+0000] {processor.py:840} INFO - DAG(s) 'social_media_pipeline' retrieved from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T06:50:30.034+0000] {logging_mixin.py:188} INFO - [2025-10-13T06:50:30.033+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-10-13T06:50:30.057+0000] {logging_mixin.py:188} INFO - [2025-10-13T06:50:30.056+0000] {dag.py:3823} INFO - Setting next_dagrun for social_media_pipeline to 2025-10-12 00:00:00+00:00, run_after=2025-10-13 00:00:00+00:00
+[2025-10-13T06:50:30.104+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_pipeline.py took 0.381 seconds
+[2025-10-13T06:51:00.432+0000] {processor.py:161} INFO - Started process (PID=80) to work on /opt/airflow/dags/data_pipeline.py
+[2025-10-13T06:51:00.433+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_pipeline.py for tasks to queue
+[2025-10-13T06:51:00.434+0000] {logging_mixin.py:188} INFO - [2025-10-13T06:51:00.434+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T06:51:00.632+0000] {processor.py:840} INFO - DAG(s) 'social_media_pipeline' retrieved from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T06:51:00.660+0000] {logging_mixin.py:188} INFO - [2025-10-13T06:51:00.660+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-10-13T06:51:00.689+0000] {logging_mixin.py:188} INFO - [2025-10-13T06:51:00.689+0000] {dag.py:3823} INFO - Setting next_dagrun for social_media_pipeline to 2025-10-12 00:00:00+00:00, run_after=2025-10-13 00:00:00+00:00
+[2025-10-13T06:51:00.750+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_pipeline.py took 0.322 seconds
+[2025-10-13T06:51:31.046+0000] {processor.py:161} INFO - Started process (PID=88) to work on /opt/airflow/dags/data_pipeline.py
+[2025-10-13T06:51:31.048+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_pipeline.py for tasks to queue
+[2025-10-13T06:51:31.049+0000] {logging_mixin.py:188} INFO - [2025-10-13T06:51:31.049+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T06:51:31.239+0000] {processor.py:840} INFO - DAG(s) 'social_media_pipeline' retrieved from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T06:51:31.270+0000] {logging_mixin.py:188} INFO - [2025-10-13T06:51:31.270+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-10-13T06:51:31.298+0000] {logging_mixin.py:188} INFO - [2025-10-13T06:51:31.298+0000] {dag.py:3823} INFO - Setting next_dagrun for social_media_pipeline to 2025-10-12 00:00:00+00:00, run_after=2025-10-13 00:00:00+00:00
+[2025-10-13T06:51:31.348+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_pipeline.py took 0.306 seconds
+[2025-10-13T06:52:01.727+0000] {processor.py:161} INFO - Started process (PID=89) to work on /opt/airflow/dags/data_pipeline.py
+[2025-10-13T06:52:01.728+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_pipeline.py for tasks to queue
+[2025-10-13T06:52:01.729+0000] {logging_mixin.py:188} INFO - [2025-10-13T06:52:01.729+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T06:52:01.924+0000] {processor.py:840} INFO - DAG(s) 'social_media_pipeline' retrieved from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T06:52:01.953+0000] {logging_mixin.py:188} INFO - [2025-10-13T06:52:01.953+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-10-13T06:52:01.979+0000] {logging_mixin.py:188} INFO - [2025-10-13T06:52:01.978+0000] {dag.py:3823} INFO - Setting next_dagrun for social_media_pipeline to 2025-10-12 00:00:00+00:00, run_after=2025-10-13 00:00:00+00:00
+[2025-10-13T06:52:02.031+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_pipeline.py took 0.308 seconds
+[2025-10-13T06:52:32.414+0000] {processor.py:161} INFO - Started process (PID=90) to work on /opt/airflow/dags/data_pipeline.py
+[2025-10-13T06:52:32.415+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_pipeline.py for tasks to queue
+[2025-10-13T06:52:32.416+0000] {logging_mixin.py:188} INFO - [2025-10-13T06:52:32.416+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T06:52:32.604+0000] {processor.py:840} INFO - DAG(s) 'social_media_pipeline' retrieved from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T06:52:32.633+0000] {logging_mixin.py:188} INFO - [2025-10-13T06:52:32.632+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-10-13T06:52:32.660+0000] {logging_mixin.py:188} INFO - [2025-10-13T06:52:32.660+0000] {dag.py:3823} INFO - Setting next_dagrun for social_media_pipeline to 2025-10-12 00:00:00+00:00, run_after=2025-10-13 00:00:00+00:00
+[2025-10-13T06:52:32.717+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_pipeline.py took 0.305 seconds
+[2025-10-13T06:53:05.049+0000] {processor.py:161} INFO - Started process (PID=108) to work on /opt/airflow/dags/data_pipeline.py
+[2025-10-13T06:53:05.050+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_pipeline.py for tasks to queue
+[2025-10-13T06:53:05.050+0000] {logging_mixin.py:188} INFO - [2025-10-13T06:53:05.050+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T06:53:05.225+0000] {processor.py:840} INFO - DAG(s) 'social_media_pipeline' retrieved from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T06:53:05.254+0000] {logging_mixin.py:188} INFO - [2025-10-13T06:53:05.254+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-10-13T06:53:05.286+0000] {logging_mixin.py:188} INFO - [2025-10-13T06:53:05.285+0000] {dag.py:3823} INFO - Setting next_dagrun for social_media_pipeline to 2025-10-13 00:00:00+00:00, run_after=2025-10-14 00:00:00+00:00
+[2025-10-13T06:53:05.348+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_pipeline.py took 0.304 seconds
+[2025-10-13T06:53:36.415+0000] {processor.py:161} INFO - Started process (PID=160) to work on /opt/airflow/dags/data_pipeline.py
+[2025-10-13T06:53:36.416+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_pipeline.py for tasks to queue
+[2025-10-13T06:53:36.417+0000] {logging_mixin.py:188} INFO - [2025-10-13T06:53:36.416+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T06:53:36.606+0000] {processor.py:840} INFO - DAG(s) 'social_media_pipeline' retrieved from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T06:53:36.635+0000] {logging_mixin.py:188} INFO - [2025-10-13T06:53:36.634+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-10-13T06:53:36.668+0000] {logging_mixin.py:188} INFO - [2025-10-13T06:53:36.668+0000] {dag.py:3823} INFO - Setting next_dagrun for social_media_pipeline to 2025-10-13 00:00:00+00:00, run_after=2025-10-14 00:00:00+00:00
+[2025-10-13T06:53:36.762+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_pipeline.py took 0.350 seconds
+[2025-10-13T06:54:07.176+0000] {processor.py:161} INFO - Started process (PID=161) to work on /opt/airflow/dags/data_pipeline.py
+[2025-10-13T06:54:07.177+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_pipeline.py for tasks to queue
+[2025-10-13T06:54:07.178+0000] {logging_mixin.py:188} INFO - [2025-10-13T06:54:07.177+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T06:54:07.371+0000] {processor.py:840} INFO - DAG(s) 'social_media_pipeline' retrieved from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T06:54:07.400+0000] {logging_mixin.py:188} INFO - [2025-10-13T06:54:07.399+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-10-13T06:54:07.427+0000] {logging_mixin.py:188} INFO - [2025-10-13T06:54:07.426+0000] {dag.py:3823} INFO - Setting next_dagrun for social_media_pipeline to 2025-10-13 00:00:00+00:00, run_after=2025-10-14 00:00:00+00:00
+[2025-10-13T06:54:07.484+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_pipeline.py took 0.310 seconds
+[2025-10-13T06:54:37.792+0000] {processor.py:161} INFO - Started process (PID=162) to work on /opt/airflow/dags/data_pipeline.py
+[2025-10-13T06:54:37.792+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_pipeline.py for tasks to queue
+[2025-10-13T06:54:37.793+0000] {logging_mixin.py:188} INFO - [2025-10-13T06:54:37.793+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T06:54:37.979+0000] {processor.py:840} INFO - DAG(s) 'social_media_pipeline' retrieved from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T06:54:38.010+0000] {logging_mixin.py:188} INFO - [2025-10-13T06:54:38.009+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-10-13T06:54:38.037+0000] {logging_mixin.py:188} INFO - [2025-10-13T06:54:38.037+0000] {dag.py:3823} INFO - Setting next_dagrun for social_media_pipeline to 2025-10-13 00:00:00+00:00, run_after=2025-10-14 00:00:00+00:00
+[2025-10-13T06:54:38.090+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_pipeline.py took 0.301 seconds
+[2025-10-13T06:55:08.335+0000] {processor.py:161} INFO - Started process (PID=163) to work on /opt/airflow/dags/data_pipeline.py
+[2025-10-13T06:55:08.336+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_pipeline.py for tasks to queue
+[2025-10-13T06:55:08.338+0000] {logging_mixin.py:188} INFO - [2025-10-13T06:55:08.337+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T06:55:08.559+0000] {processor.py:840} INFO - DAG(s) 'social_media_pipeline' retrieved from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T06:55:08.588+0000] {logging_mixin.py:188} INFO - [2025-10-13T06:55:08.587+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-10-13T06:55:08.617+0000] {logging_mixin.py:188} INFO - [2025-10-13T06:55:08.616+0000] {dag.py:3823} INFO - Setting next_dagrun for social_media_pipeline to 2025-10-13 00:00:00+00:00, run_after=2025-10-14 00:00:00+00:00
+[2025-10-13T06:55:08.671+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_pipeline.py took 0.340 seconds
+[2025-10-13T06:55:39.011+0000] {processor.py:161} INFO - Started process (PID=164) to work on /opt/airflow/dags/data_pipeline.py
+[2025-10-13T06:55:39.012+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_pipeline.py for tasks to queue
+[2025-10-13T06:55:39.013+0000] {logging_mixin.py:188} INFO - [2025-10-13T06:55:39.013+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T06:55:39.204+0000] {processor.py:840} INFO - DAG(s) 'social_media_pipeline' retrieved from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T06:55:39.234+0000] {logging_mixin.py:188} INFO - [2025-10-13T06:55:39.233+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-10-13T06:55:39.263+0000] {logging_mixin.py:188} INFO - [2025-10-13T06:55:39.263+0000] {dag.py:3823} INFO - Setting next_dagrun for social_media_pipeline to 2025-10-13 00:00:00+00:00, run_after=2025-10-14 00:00:00+00:00
+[2025-10-13T06:55:39.317+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_pipeline.py took 0.309 seconds
+[2025-10-13T06:56:09.654+0000] {processor.py:161} INFO - Started process (PID=165) to work on /opt/airflow/dags/data_pipeline.py
+[2025-10-13T06:56:09.655+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_pipeline.py for tasks to queue
+[2025-10-13T06:56:09.656+0000] {logging_mixin.py:188} INFO - [2025-10-13T06:56:09.656+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T06:56:09.852+0000] {processor.py:840} INFO - DAG(s) 'social_media_pipeline' retrieved from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T06:56:09.882+0000] {logging_mixin.py:188} INFO - [2025-10-13T06:56:09.882+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-10-13T06:56:09.911+0000] {logging_mixin.py:188} INFO - [2025-10-13T06:56:09.910+0000] {dag.py:3823} INFO - Setting next_dagrun for social_media_pipeline to 2025-10-13 00:00:00+00:00, run_after=2025-10-14 00:00:00+00:00
+[2025-10-13T06:56:09.970+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_pipeline.py took 0.318 seconds
+[2025-10-13T06:56:40.304+0000] {processor.py:161} INFO - Started process (PID=166) to work on /opt/airflow/dags/data_pipeline.py
+[2025-10-13T06:56:40.305+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_pipeline.py for tasks to queue
+[2025-10-13T06:56:40.306+0000] {logging_mixin.py:188} INFO - [2025-10-13T06:56:40.306+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T06:56:40.504+0000] {processor.py:840} INFO - DAG(s) 'social_media_pipeline' retrieved from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T06:56:40.534+0000] {logging_mixin.py:188} INFO - [2025-10-13T06:56:40.534+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-10-13T06:56:40.564+0000] {logging_mixin.py:188} INFO - [2025-10-13T06:56:40.564+0000] {dag.py:3823} INFO - Setting next_dagrun for social_media_pipeline to 2025-10-13 00:00:00+00:00, run_after=2025-10-14 00:00:00+00:00
+[2025-10-13T06:56:40.616+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_pipeline.py took 0.316 seconds
+[2025-10-13T06:57:10.992+0000] {processor.py:161} INFO - Started process (PID=167) to work on /opt/airflow/dags/data_pipeline.py
+[2025-10-13T06:57:10.993+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_pipeline.py for tasks to queue
+[2025-10-13T06:57:10.994+0000] {logging_mixin.py:188} INFO - [2025-10-13T06:57:10.994+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T06:57:11.202+0000] {processor.py:840} INFO - DAG(s) 'social_media_pipeline' retrieved from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T06:57:11.233+0000] {logging_mixin.py:188} INFO - [2025-10-13T06:57:11.233+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-10-13T06:57:11.261+0000] {logging_mixin.py:188} INFO - [2025-10-13T06:57:11.261+0000] {dag.py:3823} INFO - Setting next_dagrun for social_media_pipeline to 2025-10-13 00:00:00+00:00, run_after=2025-10-14 00:00:00+00:00
+[2025-10-13T06:57:11.324+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_pipeline.py took 0.335 seconds
+[2025-10-13T06:57:41.573+0000] {processor.py:161} INFO - Started process (PID=168) to work on /opt/airflow/dags/data_pipeline.py
+[2025-10-13T06:57:41.574+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_pipeline.py for tasks to queue
+[2025-10-13T06:57:41.575+0000] {logging_mixin.py:188} INFO - [2025-10-13T06:57:41.575+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T06:57:41.763+0000] {processor.py:840} INFO - DAG(s) 'social_media_pipeline' retrieved from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T06:57:41.795+0000] {logging_mixin.py:188} INFO - [2025-10-13T06:57:41.794+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-10-13T06:57:41.823+0000] {logging_mixin.py:188} INFO - [2025-10-13T06:57:41.823+0000] {dag.py:3823} INFO - Setting next_dagrun for social_media_pipeline to 2025-10-13 00:00:00+00:00, run_after=2025-10-14 00:00:00+00:00
+[2025-10-13T06:57:41.882+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_pipeline.py took 0.311 seconds
+[2025-10-13T06:58:12.113+0000] {processor.py:161} INFO - Started process (PID=169) to work on /opt/airflow/dags/data_pipeline.py
+[2025-10-13T06:58:12.114+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_pipeline.py for tasks to queue
+[2025-10-13T06:58:12.115+0000] {logging_mixin.py:188} INFO - [2025-10-13T06:58:12.115+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T06:58:12.300+0000] {processor.py:840} INFO - DAG(s) 'social_media_pipeline' retrieved from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T06:58:12.328+0000] {logging_mixin.py:188} INFO - [2025-10-13T06:58:12.328+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-10-13T06:58:12.357+0000] {logging_mixin.py:188} INFO - [2025-10-13T06:58:12.357+0000] {dag.py:3823} INFO - Setting next_dagrun for social_media_pipeline to 2025-10-13 00:00:00+00:00, run_after=2025-10-14 00:00:00+00:00
+[2025-10-13T06:58:12.417+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_pipeline.py took 0.307 seconds
+[2025-10-13T06:58:42.676+0000] {processor.py:161} INFO - Started process (PID=170) to work on /opt/airflow/dags/data_pipeline.py
+[2025-10-13T06:58:42.677+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_pipeline.py for tasks to queue
+[2025-10-13T06:58:42.678+0000] {logging_mixin.py:188} INFO - [2025-10-13T06:58:42.677+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T06:58:42.887+0000] {processor.py:840} INFO - DAG(s) 'social_media_pipeline' retrieved from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T06:58:42.919+0000] {logging_mixin.py:188} INFO - [2025-10-13T06:58:42.918+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-10-13T06:58:42.952+0000] {logging_mixin.py:188} INFO - [2025-10-13T06:58:42.952+0000] {dag.py:3823} INFO - Setting next_dagrun for social_media_pipeline to 2025-10-13 00:00:00+00:00, run_after=2025-10-14 00:00:00+00:00
+[2025-10-13T06:58:43.018+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_pipeline.py took 0.345 seconds
+[2025-10-13T06:59:13.267+0000] {processor.py:161} INFO - Started process (PID=171) to work on /opt/airflow/dags/data_pipeline.py
+[2025-10-13T06:59:13.268+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_pipeline.py for tasks to queue
+[2025-10-13T06:59:13.269+0000] {logging_mixin.py:188} INFO - [2025-10-13T06:59:13.269+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T06:59:13.453+0000] {processor.py:840} INFO - DAG(s) 'social_media_pipeline' retrieved from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T06:59:13.484+0000] {logging_mixin.py:188} INFO - [2025-10-13T06:59:13.483+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-10-13T06:59:13.515+0000] {logging_mixin.py:188} INFO - [2025-10-13T06:59:13.514+0000] {dag.py:3823} INFO - Setting next_dagrun for social_media_pipeline to 2025-10-13 00:00:00+00:00, run_after=2025-10-14 00:00:00+00:00
+[2025-10-13T06:59:13.571+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_pipeline.py took 0.306 seconds
+[2025-10-13T06:59:43.846+0000] {processor.py:161} INFO - Started process (PID=172) to work on /opt/airflow/dags/data_pipeline.py
+[2025-10-13T06:59:43.847+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_pipeline.py for tasks to queue
+[2025-10-13T06:59:43.848+0000] {logging_mixin.py:188} INFO - [2025-10-13T06:59:43.848+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T06:59:44.066+0000] {processor.py:840} INFO - DAG(s) 'social_media_pipeline' retrieved from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T06:59:44.095+0000] {logging_mixin.py:188} INFO - [2025-10-13T06:59:44.095+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-10-13T06:59:44.122+0000] {logging_mixin.py:188} INFO - [2025-10-13T06:59:44.121+0000] {dag.py:3823} INFO - Setting next_dagrun for social_media_pipeline to 2025-10-13 00:00:00+00:00, run_after=2025-10-14 00:00:00+00:00
+[2025-10-13T06:59:44.179+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_pipeline.py took 0.336 seconds
+[2025-10-13T07:00:14.494+0000] {processor.py:161} INFO - Started process (PID=173) to work on /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:00:14.495+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_pipeline.py for tasks to queue
+[2025-10-13T07:00:14.496+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:00:14.496+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:00:14.691+0000] {processor.py:840} INFO - DAG(s) 'social_media_pipeline' retrieved from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:00:14.718+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:00:14.717+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-10-13T07:00:14.743+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:00:14.743+0000] {dag.py:3823} INFO - Setting next_dagrun for social_media_pipeline to 2025-10-13 00:00:00+00:00, run_after=2025-10-14 00:00:00+00:00
+[2025-10-13T07:00:14.800+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_pipeline.py took 0.309 seconds
+[2025-10-13T07:00:45.075+0000] {processor.py:161} INFO - Started process (PID=174) to work on /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:00:45.076+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_pipeline.py for tasks to queue
+[2025-10-13T07:00:45.077+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:00:45.077+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:00:45.256+0000] {processor.py:840} INFO - DAG(s) 'social_media_pipeline' retrieved from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:00:45.283+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:00:45.282+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-10-13T07:00:45.311+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:00:45.310+0000] {dag.py:3823} INFO - Setting next_dagrun for social_media_pipeline to 2025-10-13 00:00:00+00:00, run_after=2025-10-14 00:00:00+00:00
+[2025-10-13T07:00:45.367+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_pipeline.py took 0.295 seconds
+[2025-10-13T07:01:15.654+0000] {processor.py:161} INFO - Started process (PID=175) to work on /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:01:15.655+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_pipeline.py for tasks to queue
+[2025-10-13T07:01:15.656+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:01:15.656+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:01:15.829+0000] {processor.py:840} INFO - DAG(s) 'social_media_pipeline' retrieved from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:01:15.856+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:01:15.856+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-10-13T07:01:15.884+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:01:15.883+0000] {dag.py:3823} INFO - Setting next_dagrun for social_media_pipeline to 2025-10-13 00:00:00+00:00, run_after=2025-10-14 00:00:00+00:00
+[2025-10-13T07:01:15.945+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_pipeline.py took 0.293 seconds
+[2025-10-13T07:01:46.260+0000] {processor.py:161} INFO - Started process (PID=176) to work on /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:01:46.261+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_pipeline.py for tasks to queue
+[2025-10-13T07:01:46.262+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:01:46.261+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:01:46.440+0000] {processor.py:840} INFO - DAG(s) 'social_media_pipeline' retrieved from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:01:46.465+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:01:46.465+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-10-13T07:01:46.494+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:01:46.493+0000] {dag.py:3823} INFO - Setting next_dagrun for social_media_pipeline to 2025-10-13 00:00:00+00:00, run_after=2025-10-14 00:00:00+00:00
+[2025-10-13T07:01:46.546+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_pipeline.py took 0.289 seconds
+[2025-10-13T07:02:16.729+0000] {processor.py:161} INFO - Started process (PID=177) to work on /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:02:16.730+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_pipeline.py for tasks to queue
+[2025-10-13T07:02:16.731+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:02:16.731+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:02:16.906+0000] {processor.py:840} INFO - DAG(s) 'social_media_pipeline' retrieved from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:02:16.932+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:02:16.932+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-10-13T07:02:16.961+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:02:16.961+0000] {dag.py:3823} INFO - Setting next_dagrun for social_media_pipeline to 2025-10-13 00:00:00+00:00, run_after=2025-10-14 00:00:00+00:00
+[2025-10-13T07:02:17.013+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_pipeline.py took 0.286 seconds
+[2025-10-13T07:02:47.199+0000] {processor.py:161} INFO - Started process (PID=178) to work on /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:02:47.200+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_pipeline.py for tasks to queue
+[2025-10-13T07:02:47.202+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:02:47.201+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:02:47.374+0000] {processor.py:840} INFO - DAG(s) 'social_media_pipeline' retrieved from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:02:47.402+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:02:47.401+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-10-13T07:02:47.430+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:02:47.430+0000] {dag.py:3823} INFO - Setting next_dagrun for social_media_pipeline to 2025-10-13 00:00:00+00:00, run_after=2025-10-14 00:00:00+00:00
+[2025-10-13T07:02:47.478+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_pipeline.py took 0.282 seconds
+[2025-10-13T07:03:17.659+0000] {processor.py:161} INFO - Started process (PID=179) to work on /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:03:17.660+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_pipeline.py for tasks to queue
+[2025-10-13T07:03:17.661+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:03:17.661+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:03:17.852+0000] {processor.py:840} INFO - DAG(s) 'social_media_pipeline' retrieved from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:03:17.883+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:03:17.882+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-10-13T07:03:17.912+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:03:17.912+0000] {dag.py:3823} INFO - Setting next_dagrun for social_media_pipeline to 2025-10-13 00:00:00+00:00, run_after=2025-10-14 00:00:00+00:00
+[2025-10-13T07:03:17.978+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_pipeline.py took 0.321 seconds
+[2025-10-13T07:03:48.276+0000] {processor.py:161} INFO - Started process (PID=180) to work on /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:03:48.277+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_pipeline.py for tasks to queue
+[2025-10-13T07:03:48.278+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:03:48.277+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:03:48.552+0000] {processor.py:840} INFO - DAG(s) 'social_media_pipeline' retrieved from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:03:48.590+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:03:48.589+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-10-13T07:03:48.619+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:03:48.619+0000] {dag.py:3823} INFO - Setting next_dagrun for social_media_pipeline to 2025-10-13 00:00:00+00:00, run_after=2025-10-14 00:00:00+00:00
+[2025-10-13T07:03:48.685+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_pipeline.py took 0.411 seconds
+[2025-10-13T07:04:19.016+0000] {processor.py:161} INFO - Started process (PID=181) to work on /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:04:19.017+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_pipeline.py for tasks to queue
+[2025-10-13T07:04:19.018+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:04:19.018+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:04:19.222+0000] {processor.py:840} INFO - DAG(s) 'social_media_pipeline' retrieved from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:04:19.251+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:04:19.251+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-10-13T07:04:19.282+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:04:19.282+0000] {dag.py:3823} INFO - Setting next_dagrun for social_media_pipeline to 2025-10-13 00:00:00+00:00, run_after=2025-10-14 00:00:00+00:00
+[2025-10-13T07:04:19.333+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_pipeline.py took 0.319 seconds
+[2025-10-13T07:04:49.608+0000] {processor.py:161} INFO - Started process (PID=182) to work on /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:04:49.609+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_pipeline.py for tasks to queue
+[2025-10-13T07:04:49.609+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:04:49.609+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:04:49.790+0000] {processor.py:840} INFO - DAG(s) 'social_media_pipeline' retrieved from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:04:49.816+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:04:49.815+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-10-13T07:04:49.841+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:04:49.841+0000] {dag.py:3823} INFO - Setting next_dagrun for social_media_pipeline to 2025-10-13 00:00:00+00:00, run_after=2025-10-14 00:00:00+00:00
+[2025-10-13T07:04:49.906+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_pipeline.py took 0.301 seconds
+[2025-10-13T07:05:20.222+0000] {processor.py:161} INFO - Started process (PID=183) to work on /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:05:20.223+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_pipeline.py for tasks to queue
+[2025-10-13T07:05:20.224+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:05:20.224+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:05:20.405+0000] {processor.py:840} INFO - DAG(s) 'social_media_pipeline' retrieved from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:05:20.436+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:05:20.436+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-10-13T07:05:20.467+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:05:20.467+0000] {dag.py:3823} INFO - Setting next_dagrun for social_media_pipeline to 2025-10-13 00:00:00+00:00, run_after=2025-10-14 00:00:00+00:00
+[2025-10-13T07:05:20.522+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_pipeline.py took 0.302 seconds
+[2025-10-13T07:05:50.800+0000] {processor.py:161} INFO - Started process (PID=184) to work on /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:05:50.801+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_pipeline.py for tasks to queue
+[2025-10-13T07:05:50.801+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:05:50.801+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:05:51.019+0000] {processor.py:840} INFO - DAG(s) 'social_media_pipeline' retrieved from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:05:51.051+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:05:51.050+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-10-13T07:05:51.085+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:05:51.084+0000] {dag.py:3823} INFO - Setting next_dagrun for social_media_pipeline to 2025-10-13 00:00:00+00:00, run_after=2025-10-14 00:00:00+00:00
+[2025-10-13T07:05:51.145+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_pipeline.py took 0.348 seconds
+[2025-10-13T07:06:21.340+0000] {processor.py:161} INFO - Started process (PID=185) to work on /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:06:21.341+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_pipeline.py for tasks to queue
+[2025-10-13T07:06:21.343+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:06:21.343+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:06:21.577+0000] {processor.py:840} INFO - DAG(s) 'social_media_pipeline' retrieved from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:06:21.606+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:06:21.605+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-10-13T07:06:21.634+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:06:21.634+0000] {dag.py:3823} INFO - Setting next_dagrun for social_media_pipeline to 2025-10-13 00:00:00+00:00, run_after=2025-10-14 00:00:00+00:00
+[2025-10-13T07:06:21.696+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_pipeline.py took 0.359 seconds
+[2025-10-13T07:06:51.906+0000] {processor.py:161} INFO - Started process (PID=186) to work on /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:06:51.907+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_pipeline.py for tasks to queue
+[2025-10-13T07:06:51.908+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:06:51.908+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:06:52.086+0000] {processor.py:840} INFO - DAG(s) 'social_media_pipeline' retrieved from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:06:52.113+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:06:52.113+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-10-13T07:06:52.139+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:06:52.138+0000] {dag.py:3823} INFO - Setting next_dagrun for social_media_pipeline to 2025-10-13 00:00:00+00:00, run_after=2025-10-14 00:00:00+00:00
+[2025-10-13T07:06:52.189+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_pipeline.py took 0.287 seconds
+[2025-10-13T07:07:22.376+0000] {processor.py:161} INFO - Started process (PID=187) to work on /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:07:22.377+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_pipeline.py for tasks to queue
+[2025-10-13T07:07:22.378+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:07:22.378+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:07:22.561+0000] {processor.py:840} INFO - DAG(s) 'social_media_pipeline' retrieved from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:07:22.587+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:07:22.587+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-10-13T07:07:22.612+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:07:22.612+0000] {dag.py:3823} INFO - Setting next_dagrun for social_media_pipeline to 2025-10-13 00:00:00+00:00, run_after=2025-10-14 00:00:00+00:00
+[2025-10-13T07:07:22.664+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_pipeline.py took 0.290 seconds
+[2025-10-13T07:07:52.954+0000] {processor.py:161} INFO - Started process (PID=188) to work on /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:07:52.955+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_pipeline.py for tasks to queue
+[2025-10-13T07:07:52.956+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:07:52.956+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:07:53.132+0000] {processor.py:840} INFO - DAG(s) 'social_media_pipeline' retrieved from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:07:53.156+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:07:53.156+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-10-13T07:07:53.180+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:07:53.180+0000] {dag.py:3823} INFO - Setting next_dagrun for social_media_pipeline to 2025-10-13 00:00:00+00:00, run_after=2025-10-14 00:00:00+00:00
+[2025-10-13T07:07:53.227+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_pipeline.py took 0.275 seconds
+[2025-10-13T07:08:23.417+0000] {processor.py:161} INFO - Started process (PID=189) to work on /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:08:23.418+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_pipeline.py for tasks to queue
+[2025-10-13T07:08:23.419+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:08:23.419+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:08:23.598+0000] {processor.py:840} INFO - DAG(s) 'social_media_pipeline' retrieved from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:08:23.629+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:08:23.629+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-10-13T07:08:23.656+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:08:23.656+0000] {dag.py:3823} INFO - Setting next_dagrun for social_media_pipeline to 2025-10-13 00:00:00+00:00, run_after=2025-10-14 00:00:00+00:00
+[2025-10-13T07:08:23.708+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_pipeline.py took 0.293 seconds
+[2025-10-13T07:08:54.008+0000] {processor.py:161} INFO - Started process (PID=190) to work on /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:08:54.009+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_pipeline.py for tasks to queue
+[2025-10-13T07:08:54.010+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:08:54.010+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:08:54.290+0000] {processor.py:840} INFO - DAG(s) 'social_media_pipeline' retrieved from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:08:54.330+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:08:54.330+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-10-13T07:08:54.365+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:08:54.364+0000] {dag.py:3823} INFO - Setting next_dagrun for social_media_pipeline to 2025-10-13 00:00:00+00:00, run_after=2025-10-14 00:00:00+00:00
+[2025-10-13T07:08:54.425+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_pipeline.py took 0.420 seconds
+[2025-10-13T07:09:24.755+0000] {processor.py:161} INFO - Started process (PID=191) to work on /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:09:24.756+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_pipeline.py for tasks to queue
+[2025-10-13T07:09:24.757+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:09:24.757+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:09:24.955+0000] {processor.py:840} INFO - DAG(s) 'social_media_pipeline' retrieved from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:09:24.982+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:09:24.982+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-10-13T07:09:25.008+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:09:25.008+0000] {dag.py:3823} INFO - Setting next_dagrun for social_media_pipeline to 2025-10-13 00:00:00+00:00, run_after=2025-10-14 00:00:00+00:00
+[2025-10-13T07:09:25.059+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_pipeline.py took 0.308 seconds
+[2025-10-13T07:09:55.327+0000] {processor.py:161} INFO - Started process (PID=192) to work on /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:09:55.328+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_pipeline.py for tasks to queue
+[2025-10-13T07:09:55.329+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:09:55.329+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:09:55.593+0000] {processor.py:840} INFO - DAG(s) 'social_media_pipeline' retrieved from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:09:55.620+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:09:55.620+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-10-13T07:09:55.645+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:09:55.645+0000] {dag.py:3823} INFO - Setting next_dagrun for social_media_pipeline to 2025-10-13 00:00:00+00:00, run_after=2025-10-14 00:00:00+00:00
+[2025-10-13T07:09:55.694+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_pipeline.py took 0.370 seconds
+[2025-10-13T07:10:25.931+0000] {processor.py:161} INFO - Started process (PID=193) to work on /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:10:25.932+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_pipeline.py for tasks to queue
+[2025-10-13T07:10:25.934+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:10:25.933+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:10:26.123+0000] {processor.py:840} INFO - DAG(s) 'social_media_pipeline' retrieved from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:10:26.150+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:10:26.150+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-10-13T07:10:26.175+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:10:26.175+0000] {dag.py:3823} INFO - Setting next_dagrun for social_media_pipeline to 2025-10-13 00:00:00+00:00, run_after=2025-10-14 00:00:00+00:00
+[2025-10-13T07:10:26.235+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_pipeline.py took 0.308 seconds
+[2025-10-13T07:10:56.544+0000] {processor.py:161} INFO - Started process (PID=194) to work on /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:10:56.545+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_pipeline.py for tasks to queue
+[2025-10-13T07:10:56.546+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:10:56.546+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:10:56.717+0000] {processor.py:840} INFO - DAG(s) 'social_media_pipeline' retrieved from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:10:56.742+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:10:56.741+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-10-13T07:10:56.766+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:10:56.765+0000] {dag.py:3823} INFO - Setting next_dagrun for social_media_pipeline to 2025-10-13 00:00:00+00:00, run_after=2025-10-14 00:00:00+00:00
+[2025-10-13T07:10:56.817+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_pipeline.py took 0.275 seconds
+[2025-10-13T07:11:27.022+0000] {processor.py:161} INFO - Started process (PID=195) to work on /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:11:27.023+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_pipeline.py for tasks to queue
+[2025-10-13T07:11:27.023+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:11:27.023+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:11:27.197+0000] {processor.py:840} INFO - DAG(s) 'social_media_pipeline' retrieved from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:11:27.221+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:11:27.221+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-10-13T07:11:27.248+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:11:27.247+0000] {dag.py:3823} INFO - Setting next_dagrun for social_media_pipeline to 2025-10-13 00:00:00+00:00, run_after=2025-10-14 00:00:00+00:00
+[2025-10-13T07:11:27.298+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_pipeline.py took 0.278 seconds
+[2025-10-13T07:11:57.504+0000] {processor.py:161} INFO - Started process (PID=196) to work on /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:11:57.505+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_pipeline.py for tasks to queue
+[2025-10-13T07:11:57.506+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:11:57.506+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:11:57.676+0000] {processor.py:840} INFO - DAG(s) 'social_media_pipeline' retrieved from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:11:57.699+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:11:57.699+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-10-13T07:11:57.725+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:11:57.725+0000] {dag.py:3823} INFO - Setting next_dagrun for social_media_pipeline to 2025-10-13 00:00:00+00:00, run_after=2025-10-14 00:00:00+00:00
+[2025-10-13T07:11:57.774+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_pipeline.py took 0.273 seconds
+[2025-10-13T07:12:27.999+0000] {processor.py:161} INFO - Started process (PID=197) to work on /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:12:28.001+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_pipeline.py for tasks to queue
+[2025-10-13T07:12:28.003+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:12:28.003+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:12:28.203+0000] {processor.py:840} INFO - DAG(s) 'social_media_pipeline' retrieved from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:12:28.227+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:12:28.227+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-10-13T07:12:28.252+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:12:28.252+0000] {dag.py:3823} INFO - Setting next_dagrun for social_media_pipeline to 2025-10-13 00:00:00+00:00, run_after=2025-10-14 00:00:00+00:00
+[2025-10-13T07:12:28.306+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_pipeline.py took 0.310 seconds
+[2025-10-13T07:12:58.565+0000] {processor.py:161} INFO - Started process (PID=198) to work on /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:12:58.566+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_pipeline.py for tasks to queue
+[2025-10-13T07:12:58.567+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:12:58.567+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:12:58.741+0000] {processor.py:840} INFO - DAG(s) 'social_media_pipeline' retrieved from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:12:58.766+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:12:58.766+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-10-13T07:12:58.795+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:12:58.795+0000] {dag.py:3823} INFO - Setting next_dagrun for social_media_pipeline to 2025-10-13 00:00:00+00:00, run_after=2025-10-14 00:00:00+00:00
+[2025-10-13T07:12:58.845+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_pipeline.py took 0.283 seconds
+[2025-10-13T07:13:29.025+0000] {processor.py:161} INFO - Started process (PID=199) to work on /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:13:29.026+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_pipeline.py for tasks to queue
+[2025-10-13T07:13:29.027+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:13:29.027+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:13:29.228+0000] {processor.py:840} INFO - DAG(s) 'social_media_pipeline' retrieved from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:13:29.252+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:13:29.252+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-10-13T07:13:29.278+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:13:29.278+0000] {dag.py:3823} INFO - Setting next_dagrun for social_media_pipeline to 2025-10-13 00:00:00+00:00, run_after=2025-10-14 00:00:00+00:00
+[2025-10-13T07:13:29.327+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_pipeline.py took 0.305 seconds
+[2025-10-13T07:13:59.629+0000] {processor.py:161} INFO - Started process (PID=200) to work on /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:13:59.630+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_pipeline.py for tasks to queue
+[2025-10-13T07:13:59.631+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:13:59.631+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:13:59.813+0000] {processor.py:840} INFO - DAG(s) 'social_media_pipeline' retrieved from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:13:59.841+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:13:59.841+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-10-13T07:13:59.867+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:13:59.867+0000] {dag.py:3823} INFO - Setting next_dagrun for social_media_pipeline to 2025-10-13 00:00:00+00:00, run_after=2025-10-14 00:00:00+00:00
+[2025-10-13T07:13:59.914+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_pipeline.py took 0.288 seconds
+[2025-10-13T07:14:30.082+0000] {processor.py:161} INFO - Started process (PID=201) to work on /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:14:30.083+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_pipeline.py for tasks to queue
+[2025-10-13T07:14:30.084+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:14:30.084+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:14:30.280+0000] {processor.py:840} INFO - DAG(s) 'social_media_pipeline' retrieved from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:14:30.311+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:14:30.311+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-10-13T07:14:30.340+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:14:30.340+0000] {dag.py:3823} INFO - Setting next_dagrun for social_media_pipeline to 2025-10-13 00:00:00+00:00, run_after=2025-10-14 00:00:00+00:00
+[2025-10-13T07:14:30.397+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_pipeline.py took 0.318 seconds
+[2025-10-13T07:15:00.624+0000] {processor.py:161} INFO - Started process (PID=202) to work on /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:15:00.625+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_pipeline.py for tasks to queue
+[2025-10-13T07:15:00.626+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:15:00.625+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:15:00.812+0000] {processor.py:840} INFO - DAG(s) 'social_media_pipeline' retrieved from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:15:00.841+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:15:00.841+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-10-13T07:15:00.870+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:15:00.869+0000] {dag.py:3823} INFO - Setting next_dagrun for social_media_pipeline to 2025-10-13 00:00:00+00:00, run_after=2025-10-14 00:00:00+00:00
+[2025-10-13T07:15:00.934+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_pipeline.py took 0.312 seconds
+[2025-10-13T07:15:31.201+0000] {processor.py:161} INFO - Started process (PID=203) to work on /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:15:31.203+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_pipeline.py for tasks to queue
+[2025-10-13T07:15:31.204+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:15:31.204+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:15:31.407+0000] {processor.py:840} INFO - DAG(s) 'social_media_pipeline' retrieved from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:15:31.439+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:15:31.438+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-10-13T07:15:31.469+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:15:31.468+0000] {dag.py:3823} INFO - Setting next_dagrun for social_media_pipeline to 2025-10-13 00:00:00+00:00, run_after=2025-10-14 00:00:00+00:00
+[2025-10-13T07:15:31.523+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_pipeline.py took 0.325 seconds
+[2025-10-13T07:16:01.768+0000] {processor.py:161} INFO - Started process (PID=204) to work on /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:16:01.769+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_pipeline.py for tasks to queue
+[2025-10-13T07:16:01.770+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:16:01.770+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:16:01.975+0000] {processor.py:840} INFO - DAG(s) 'social_media_pipeline' retrieved from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:16:02.006+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:16:02.006+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-10-13T07:16:02.035+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:16:02.035+0000] {dag.py:3823} INFO - Setting next_dagrun for social_media_pipeline to 2025-10-13 00:00:00+00:00, run_after=2025-10-14 00:00:00+00:00
+[2025-10-13T07:16:02.090+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_pipeline.py took 0.325 seconds
+[2025-10-13T07:16:32.342+0000] {processor.py:161} INFO - Started process (PID=205) to work on /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:16:32.342+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_pipeline.py for tasks to queue
+[2025-10-13T07:16:32.343+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:16:32.343+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:16:32.516+0000] {processor.py:840} INFO - DAG(s) 'social_media_pipeline' retrieved from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:16:32.543+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:16:32.543+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-10-13T07:16:32.569+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:16:32.569+0000] {dag.py:3823} INFO - Setting next_dagrun for social_media_pipeline to 2025-10-13 00:00:00+00:00, run_after=2025-10-14 00:00:00+00:00
+[2025-10-13T07:16:32.618+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_pipeline.py took 0.278 seconds
+[2025-10-13T07:17:02.811+0000] {processor.py:161} INFO - Started process (PID=206) to work on /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:17:02.812+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_pipeline.py for tasks to queue
+[2025-10-13T07:17:02.813+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:17:02.813+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:17:02.993+0000] {processor.py:840} INFO - DAG(s) 'social_media_pipeline' retrieved from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:17:03.022+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:17:03.022+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-10-13T07:17:03.051+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:17:03.051+0000] {dag.py:3823} INFO - Setting next_dagrun for social_media_pipeline to 2025-10-13 00:00:00+00:00, run_after=2025-10-14 00:00:00+00:00
+[2025-10-13T07:17:03.110+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_pipeline.py took 0.301 seconds
+[2025-10-13T07:17:33.373+0000] {processor.py:161} INFO - Started process (PID=207) to work on /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:17:33.374+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_pipeline.py for tasks to queue
+[2025-10-13T07:17:33.375+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:17:33.375+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:17:33.550+0000] {processor.py:840} INFO - DAG(s) 'social_media_pipeline' retrieved from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:17:33.580+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:17:33.579+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-10-13T07:17:33.606+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:17:33.606+0000] {dag.py:3823} INFO - Setting next_dagrun for social_media_pipeline to 2025-10-13 00:00:00+00:00, run_after=2025-10-14 00:00:00+00:00
+[2025-10-13T07:17:33.656+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_pipeline.py took 0.286 seconds
+[2025-10-13T07:18:03.839+0000] {processor.py:161} INFO - Started process (PID=208) to work on /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:18:03.840+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_pipeline.py for tasks to queue
+[2025-10-13T07:18:03.841+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:18:03.840+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:18:04.019+0000] {processor.py:840} INFO - DAG(s) 'social_media_pipeline' retrieved from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:18:04.050+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:18:04.050+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-10-13T07:18:04.082+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:18:04.081+0000] {dag.py:3823} INFO - Setting next_dagrun for social_media_pipeline to 2025-10-13 00:00:00+00:00, run_after=2025-10-14 00:00:00+00:00
+[2025-10-13T07:18:04.140+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_pipeline.py took 0.303 seconds
+[2025-10-13T07:18:34.431+0000] {processor.py:161} INFO - Started process (PID=209) to work on /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:18:34.432+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_pipeline.py for tasks to queue
+[2025-10-13T07:18:34.433+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:18:34.432+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:18:34.639+0000] {processor.py:840} INFO - DAG(s) 'social_media_pipeline' retrieved from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:18:34.673+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:18:34.673+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-10-13T07:18:34.707+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:18:34.707+0000] {dag.py:3823} INFO - Setting next_dagrun for social_media_pipeline to 2025-10-13 00:00:00+00:00, run_after=2025-10-14 00:00:00+00:00
+[2025-10-13T07:18:34.766+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_pipeline.py took 0.339 seconds
+[2025-10-13T07:19:04.890+0000] {processor.py:161} INFO - Started process (PID=210) to work on /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:19:04.892+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_pipeline.py for tasks to queue
+[2025-10-13T07:19:04.893+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:19:04.893+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:19:05.099+0000] {processor.py:840} INFO - DAG(s) 'social_media_pipeline' retrieved from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:19:05.128+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:19:05.128+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-10-13T07:19:05.161+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:19:05.161+0000] {dag.py:3823} INFO - Setting next_dagrun for social_media_pipeline to 2025-10-13 00:00:00+00:00, run_after=2025-10-14 00:00:00+00:00
+[2025-10-13T07:19:05.222+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_pipeline.py took 0.336 seconds
+[2025-10-13T07:19:35.472+0000] {processor.py:161} INFO - Started process (PID=211) to work on /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:19:35.474+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_pipeline.py for tasks to queue
+[2025-10-13T07:19:35.475+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:19:35.475+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:19:35.693+0000] {processor.py:840} INFO - DAG(s) 'social_media_pipeline' retrieved from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:19:35.723+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:19:35.722+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-10-13T07:19:35.756+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:19:35.756+0000] {dag.py:3823} INFO - Setting next_dagrun for social_media_pipeline to 2025-10-13 00:00:00+00:00, run_after=2025-10-14 00:00:00+00:00
+[2025-10-13T07:19:35.829+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_pipeline.py took 0.360 seconds
+[2025-10-13T07:20:06.089+0000] {processor.py:161} INFO - Started process (PID=212) to work on /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:20:06.090+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_pipeline.py for tasks to queue
+[2025-10-13T07:20:06.091+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:20:06.091+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:20:06.277+0000] {processor.py:840} INFO - DAG(s) 'social_media_pipeline' retrieved from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:20:06.303+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:20:06.303+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-10-13T07:20:06.332+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:20:06.332+0000] {dag.py:3823} INFO - Setting next_dagrun for social_media_pipeline to 2025-10-13 00:00:00+00:00, run_after=2025-10-14 00:00:00+00:00
+[2025-10-13T07:20:06.390+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_pipeline.py took 0.304 seconds
+[2025-10-13T07:20:36.683+0000] {processor.py:161} INFO - Started process (PID=213) to work on /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:20:36.685+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_pipeline.py for tasks to queue
+[2025-10-13T07:20:36.686+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:20:36.686+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:20:36.905+0000] {processor.py:840} INFO - DAG(s) 'social_media_pipeline' retrieved from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:20:36.943+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:20:36.942+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-10-13T07:20:36.973+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:20:36.972+0000] {dag.py:3823} INFO - Setting next_dagrun for social_media_pipeline to 2025-10-13 00:00:00+00:00, run_after=2025-10-14 00:00:00+00:00
+[2025-10-13T07:20:37.037+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_pipeline.py took 0.357 seconds
+[2025-10-13T07:21:07.263+0000] {processor.py:161} INFO - Started process (PID=214) to work on /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:21:07.264+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_pipeline.py for tasks to queue
+[2025-10-13T07:21:07.265+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:21:07.264+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:21:07.461+0000] {processor.py:840} INFO - DAG(s) 'social_media_pipeline' retrieved from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:21:07.490+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:21:07.489+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-10-13T07:21:07.526+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:21:07.526+0000] {dag.py:3823} INFO - Setting next_dagrun for social_media_pipeline to 2025-10-13 00:00:00+00:00, run_after=2025-10-14 00:00:00+00:00
+[2025-10-13T07:21:07.597+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_pipeline.py took 0.338 seconds
+[2025-10-13T07:21:37.853+0000] {processor.py:161} INFO - Started process (PID=215) to work on /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:21:37.854+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_pipeline.py for tasks to queue
+[2025-10-13T07:21:37.855+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:21:37.855+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:21:38.074+0000] {processor.py:840} INFO - DAG(s) 'social_media_pipeline' retrieved from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:21:38.109+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:21:38.108+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-10-13T07:21:38.143+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:21:38.143+0000] {dag.py:3823} INFO - Setting next_dagrun for social_media_pipeline to 2025-10-13 00:00:00+00:00, run_after=2025-10-14 00:00:00+00:00
+[2025-10-13T07:21:38.206+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_pipeline.py took 0.358 seconds
+[2025-10-13T07:22:08.431+0000] {processor.py:161} INFO - Started process (PID=216) to work on /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:22:08.433+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_pipeline.py for tasks to queue
+[2025-10-13T07:22:08.434+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:22:08.434+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:22:08.645+0000] {processor.py:840} INFO - DAG(s) 'social_media_pipeline' retrieved from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:22:08.674+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:22:08.674+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-10-13T07:22:08.707+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:22:08.706+0000] {dag.py:3823} INFO - Setting next_dagrun for social_media_pipeline to 2025-10-13 00:00:00+00:00, run_after=2025-10-14 00:00:00+00:00
+[2025-10-13T07:22:08.786+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_pipeline.py took 0.358 seconds
+[2025-10-13T07:22:39.010+0000] {processor.py:161} INFO - Started process (PID=217) to work on /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:22:39.011+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_pipeline.py for tasks to queue
+[2025-10-13T07:22:39.012+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:22:39.012+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:22:39.225+0000] {processor.py:840} INFO - DAG(s) 'social_media_pipeline' retrieved from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:22:39.254+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:22:39.254+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-10-13T07:22:39.282+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:22:39.282+0000] {dag.py:3823} INFO - Setting next_dagrun for social_media_pipeline to 2025-10-13 00:00:00+00:00, run_after=2025-10-14 00:00:00+00:00
+[2025-10-13T07:22:39.336+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_pipeline.py took 0.329 seconds
+[2025-10-13T07:23:09.585+0000] {processor.py:161} INFO - Started process (PID=218) to work on /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:23:09.587+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_pipeline.py for tasks to queue
+[2025-10-13T07:23:09.588+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:23:09.588+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:23:09.808+0000] {processor.py:840} INFO - DAG(s) 'social_media_pipeline' retrieved from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:23:09.836+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:23:09.835+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-10-13T07:23:09.872+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:23:09.872+0000] {dag.py:3823} INFO - Setting next_dagrun for social_media_pipeline to 2025-10-13 00:00:00+00:00, run_after=2025-10-14 00:00:00+00:00
+[2025-10-13T07:23:09.931+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_pipeline.py took 0.348 seconds
+[2025-10-13T07:23:40.159+0000] {processor.py:161} INFO - Started process (PID=219) to work on /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:23:40.160+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_pipeline.py for tasks to queue
+[2025-10-13T07:23:40.161+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:23:40.160+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:23:40.353+0000] {processor.py:840} INFO - DAG(s) 'social_media_pipeline' retrieved from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:23:40.383+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:23:40.382+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-10-13T07:23:40.413+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:23:40.413+0000] {dag.py:3823} INFO - Setting next_dagrun for social_media_pipeline to 2025-10-13 00:00:00+00:00, run_after=2025-10-14 00:00:00+00:00
+[2025-10-13T07:23:40.469+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_pipeline.py took 0.314 seconds
+[2025-10-13T07:24:10.742+0000] {processor.py:161} INFO - Started process (PID=220) to work on /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:24:10.743+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_pipeline.py for tasks to queue
+[2025-10-13T07:24:10.744+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:24:10.744+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:24:10.947+0000] {processor.py:840} INFO - DAG(s) 'social_media_pipeline' retrieved from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:24:10.975+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:24:10.974+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-10-13T07:24:11.005+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:24:11.005+0000] {dag.py:3823} INFO - Setting next_dagrun for social_media_pipeline to 2025-10-13 00:00:00+00:00, run_after=2025-10-14 00:00:00+00:00
+[2025-10-13T07:24:11.067+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_pipeline.py took 0.327 seconds
+[2025-10-13T07:24:41.328+0000] {processor.py:161} INFO - Started process (PID=221) to work on /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:24:41.329+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_pipeline.py for tasks to queue
+[2025-10-13T07:24:41.330+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:24:41.330+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:24:41.513+0000] {processor.py:840} INFO - DAG(s) 'social_media_pipeline' retrieved from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:24:41.542+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:24:41.542+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-10-13T07:24:41.571+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:24:41.571+0000] {dag.py:3823} INFO - Setting next_dagrun for social_media_pipeline to 2025-10-13 00:00:00+00:00, run_after=2025-10-14 00:00:00+00:00
+[2025-10-13T07:24:41.623+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_pipeline.py took 0.299 seconds
+[2025-10-13T07:25:11.918+0000] {processor.py:161} INFO - Started process (PID=222) to work on /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:25:11.919+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_pipeline.py for tasks to queue
+[2025-10-13T07:25:11.920+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:25:11.920+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:25:12.124+0000] {processor.py:840} INFO - DAG(s) 'social_media_pipeline' retrieved from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T07:25:12.152+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:25:12.151+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-10-13T07:25:12.180+0000] {logging_mixin.py:188} INFO - [2025-10-13T07:25:12.180+0000] {dag.py:3823} INFO - Setting next_dagrun for social_media_pipeline to 2025-10-13 00:00:00+00:00, run_after=2025-10-14 00:00:00+00:00
+[2025-10-13T07:25:12.245+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_pipeline.py took 0.331 seconds
+[2025-10-13T12:02:09.197+0000] {processor.py:161} INFO - Started process (PID=61) to work on /opt/airflow/dags/data_pipeline.py
+[2025-10-13T12:02:09.199+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_pipeline.py for tasks to queue
+[2025-10-13T12:02:09.200+0000] {logging_mixin.py:188} INFO - [2025-10-13T12:02:09.199+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T12:02:09.391+0000] {processor.py:840} INFO - DAG(s) 'social_media_pipeline' retrieved from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T12:02:09.408+0000] {logging_mixin.py:188} INFO - [2025-10-13T12:02:09.408+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-10-13T12:02:09.438+0000] {logging_mixin.py:188} INFO - [2025-10-13T12:02:09.437+0000] {dag.py:3823} INFO - Setting next_dagrun for social_media_pipeline to 2025-10-13 00:00:00+00:00, run_after=2025-10-14 00:00:00+00:00
+[2025-10-13T12:02:09.491+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_pipeline.py took 0.297 seconds
+[2025-10-13T12:02:40.576+0000] {processor.py:161} INFO - Started process (PID=79) to work on /opt/airflow/dags/data_pipeline.py
+[2025-10-13T12:02:40.577+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_pipeline.py for tasks to queue
+[2025-10-13T12:02:40.578+0000] {logging_mixin.py:188} INFO - [2025-10-13T12:02:40.578+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T12:02:40.767+0000] {processor.py:840} INFO - DAG(s) 'social_media_pipeline' retrieved from /opt/airflow/dags/data_pipeline.py
+[2025-10-13T12:02:40.873+0000] {logging_mixin.py:188} INFO - [2025-10-13T12:02:40.872+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-10-13T12:02:40.895+0000] {logging_mixin.py:188} INFO - [2025-10-13T12:02:40.895+0000] {dag.py:3823} INFO - Setting next_dagrun for social_media_pipeline to 2025-10-13 00:00:00+00:00, run_after=2025-10-14 00:00:00+00:00
+[2025-10-13T12:02:40.943+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_pipeline.py took 0.371 seconds
